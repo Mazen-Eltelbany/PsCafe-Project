@@ -1,0 +1,9 @@
+D:\Projects\PsProjcet\PsCafe-Bussiness\bin\Debug\PsCafe-Bussiness.dll
+D:\Projects\PsProjcet\PsCafe-Bussiness\bin\Debug\PsCafe-Bussiness.pdb
+D:\Projects\PsProjcet\PsCafe-Bussiness\obj\Debug\PsCafe-Bussiness.csproj.AssemblyReference.cache
+D:\Projects\PsProjcet\PsCafe-Bussiness\obj\Debug\PsCafe-Bussiness.csproj.CoreCompileInputs.cache
+D:\Projects\PsProjcet\PsCafe-Bussiness\obj\Debug\PsCafe-Bussiness.dll
+D:\Projects\PsProjcet\PsCafe-Bussiness\obj\Debug\PsCafe-Bussiness.pdb
+D:\Projects\PsProjcet\PsCafe-Bussiness\bin\Debug\PsCafe-DataAccess.dll
+D:\Projects\PsProjcet\PsCafe-Bussiness\bin\Debug\PsCafe-DataAccess.pdb
+D:\Projects\PsProjcet\PsCafe-Bussiness\obj\Debug\PsCafe-B.8CECD101.Up2Date

@@ -1,0 +1,6 @@
+D:\Projects\PsProjcet\PsCafe-DataAccess\obj\Debug\PsCafe-DataAccess.csproj.AssemblyReference.cache
+D:\Projects\PsProjcet\PsCafe-DataAccess\obj\Debug\PsCafe-DataAccess.csproj.CoreCompileInputs.cache
+D:\Projects\PsProjcet\PsCafe-DataAccess\bin\Debug\PsCafe-DataAccess.dll
+D:\Projects\PsProjcet\PsCafe-DataAccess\bin\Debug\PsCafe-DataAccess.pdb
+D:\Projects\PsProjcet\PsCafe-DataAccess\obj\Debug\PsCafe-DataAccess.dll
+D:\Projects\PsProjcet\PsCafe-DataAccess\obj\Debug\PsCafe-DataAccess.pdb

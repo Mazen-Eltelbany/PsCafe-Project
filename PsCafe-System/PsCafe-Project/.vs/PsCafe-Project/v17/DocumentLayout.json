@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\PsProjcet\\PsCafe-Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|d:\\projects\\psprojcet\\pscafe-project\\ucdrinkcardinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:ucdrinkcardinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|d:\\projects\\psprojcet\\pscafe-project\\rooms\\frmlistrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:rooms\\frmlistrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|d:\\projects\\psprojcet\\pscafe-project\\frmbuydrink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:frmbuydrink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmListRooms.cs [Design]",
+              "DocumentMoniker": "D:\\Projects\\PsProjcet\\PsCafe-Project\\Rooms\\frmListRooms.cs",
+              "RelativeDocumentMoniker": "Rooms\\frmListRooms.cs",
+              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\Rooms\\frmListRooms.cs [Design]",
+              "RelativeToolTip": "Rooms\\frmListRooms.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:56:53.454Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ucDrinkCardInfo.cs",
+              "DocumentMoniker": "D:\\Projects\\PsProjcet\\PsCafe-Project\\ucDrinkCardInfo.cs",
+              "RelativeDocumentMoniker": "ucDrinkCardInfo.cs",
+              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\ucDrinkCardInfo.cs",
+              "RelativeToolTip": "ucDrinkCardInfo.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwD8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:49:30.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmBuyDrink.cs [Design]",
+              "DocumentMoniker": "D:\\Projects\\PsProjcet\\PsCafe-Project\\frmBuyDrink.cs",
+              "RelativeDocumentMoniker": "frmBuyDrink.cs",
+              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\frmBuyDrink.cs [Design]",
+              "RelativeToolTip": "frmBuyDrink.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:49:27.274Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1524,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
