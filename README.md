@@ -10,6 +10,8 @@ A desktop café management system built using C# (WinForms) and SQL Server.
 - 🛒 Order Items (Drinks & Products)
 - 💰 Automatic Total Price Calculation
 - 📊 Order & Room Status Tracking
+- 🖥 **Windows Registry**: Read, write, and manage registry keys and values.
+- 📜 **Windows Event Log**: Create and write custom events to the Windows Event Log.    
 - ### 🔐 User Roles & Privileges
 The system supports role-based access control:
 
@@ -24,8 +26,6 @@ The system supports role-based access control:
   - Start/Finish room reservations
   - Add order items
   - View orders
-
-- 💵 Cashier:
   - View total price
   - Complete payments
 ## 🏗 Technologies Used
