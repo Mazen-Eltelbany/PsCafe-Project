@@ -1,18 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Projects\\PsProjcet\\PsCafe-Project\\",
+  "WorkspaceRootPath": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|d:\\projects\\psprojcet\\pscafe-project\\rooms\\frmlistrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:rooms\\frmlistrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|d:\\reprository\\pscafe-project\\pscafe-system\\pscafe-project\\rooms\\ucreserveroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:rooms\\ucreserveroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|d:\\projects\\psprojcet\\pscafe-project\\ucdrinkcardinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:ucdrinkcardinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\rooms\\ucreserveroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:rooms\\ucreserveroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|d:\\projects\\psprojcet\\pscafe-project\\frmbuydrink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:frmbuydrink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\rooms\\frmreserveroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:rooms\\frmreserveroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\frmlistorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:frmlistorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\frmlistorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:frmlistorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{709FE450-D8D1-494D-A940-DFF8A2930469}|PsCafe-Project.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,39 +47,72 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "frmListRooms.cs [Design]",
-              "DocumentMoniker": "D:\\Projects\\PsProjcet\\PsCafe-Project\\Rooms\\frmListRooms.cs",
-              "RelativeDocumentMoniker": "Rooms\\frmListRooms.cs",
-              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\Rooms\\frmListRooms.cs [Design]*",
-              "RelativeToolTip": "Rooms\\frmListRooms.cs [Design]*",
+              "Title": "ucReserveRoom.cs",
+              "DocumentMoniker": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\Rooms\\ucReserveRoom.cs",
+              "RelativeDocumentMoniker": "Rooms\\ucReserveRoom.cs",
+              "ToolTip": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\Rooms\\ucReserveRoom.cs",
+              "RelativeToolTip": "Rooms\\ucReserveRoom.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAxwMwAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T20:56:53.454Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ucDrinkCardInfo.cs",
-              "DocumentMoniker": "D:\\Projects\\PsProjcet\\PsCafe-Project\\ucDrinkCardInfo.cs",
-              "RelativeDocumentMoniker": "ucDrinkCardInfo.cs",
-              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\ucDrinkCardInfo.cs",
-              "RelativeToolTip": "ucDrinkCardInfo.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAqwD8AAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T20:49:30.837Z",
+              "WhenOpened": "2026-04-21T20:35:46.716Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "frmBuyDrink.cs [Design]",
-              "DocumentMoniker": "D:\\Projects\\PsProjcet\\PsCafe-Project\\frmBuyDrink.cs",
-              "RelativeDocumentMoniker": "frmBuyDrink.cs",
-              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\frmBuyDrink.cs [Design]",
-              "RelativeToolTip": "frmBuyDrink.cs [Design]",
+              "Title": "frmReserveRoom.cs",
+              "DocumentMoniker": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\Rooms\\frmReserveRoom.cs",
+              "RelativeDocumentMoniker": "Rooms\\frmReserveRoom.cs",
+              "ToolTip": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\Rooms\\frmReserveRoom.cs",
+              "RelativeToolTip": "Rooms\\frmReserveRoom.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAzwDMAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T20:49:27.274Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-04-21T20:32:02.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ucReserveRoom.cs [Design]",
+              "DocumentMoniker": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\Rooms\\ucReserveRoom.cs",
+              "RelativeDocumentMoniker": "Rooms\\ucReserveRoom.cs",
+              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\Rooms\\ucReserveRoom.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Projects\\PsProjcet\\PsCafe-Project\\Rooms\\ucReserveRoom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T20:30:49.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmListOrders.cs",
+              "DocumentMoniker": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\frmListOrders.cs",
+              "RelativeDocumentMoniker": "frmListOrders.cs",
+              "ToolTip": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\frmListOrders.cs",
+              "RelativeToolTip": "frmListOrders.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T20:24:14.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmListOrders.cs [Design]",
+              "DocumentMoniker": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\frmListOrders.cs",
+              "RelativeDocumentMoniker": "frmListOrders.cs",
+              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\frmListOrders.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Projects\\PsProjcet\\PsCafe-Project\\frmListOrders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T20:23:38.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\reprository\\PsCafe-Project\\PsCafe-System\\PsCafe-Project\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "D:\\Projects\\PsProjcet\\PsCafe-Project\\Main.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Projects\\PsProjcet\\PsCafe-Project\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T19:42:18.886Z"
             }
           ]
         },

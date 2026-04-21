@@ -84,7 +84,7 @@ namespace PsCafe_Bussiness
         {
             DataTable dt = new DataTable();
             SqlConnection connection = new SqlConnection(clsDataAccessHelper.ConnectionString);
-            string query = "SELECT * FROM Orders WHERE StartTime >= CAST(GETDATE() AS DATE) AND EndTime<DATEADD(DAY, 1, CAST(GETDATE() AS DATE));";
+            string query = "SELECT * FROM OrderView WHERE StartTime >= CAST(GETDATE() AS DATE) AND EndTime<DATEADD(DAY, 1, CAST(GETDATE() AS DATE));";
             SqlCommand cmd = new SqlCommand(query, connection);
             try
             {
@@ -257,6 +257,31 @@ namespace PsCafe_Bussiness
             }
             finally { connection.Close(); }
             return totalPrice;
+        }
+        public static double GetTotalProfitLastMonth()
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(clsDataAccessHelper.ConnectionString))
+                {
+                    connection.Open();
+                    string query = @"SELECT SUM(TotalPrice) AS TOT_PER_MONTH
+                                FROM OrderView
+                                WHERE YEAR(StartTime)  = YEAR(DATEADD(MONTH, -1, GETDATE()))
+                                AND MONTH(StartTime) = MONTH(DATEADD(MONTH, -1, GETDATE()))";
+                    SqlCommand cmd = new SqlCommand(query, connection);
+                    object scalar=cmd.ExecuteScalar();
+                    if (scalar == null || scalar == DBNull.Value)
+                        return 0;
+
+                    return Convert.ToDouble(scalar);
+                }
+            }
+            catch (Exception ex)
+            {
+                clsDataAccessHelper.AddErrorToEventLog(ex);
+            }
+            return 0;
         }
     }
 }

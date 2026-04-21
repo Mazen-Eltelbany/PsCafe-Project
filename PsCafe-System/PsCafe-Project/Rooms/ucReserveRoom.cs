@@ -175,7 +175,7 @@ namespace PsCafe_Project.Rooms
             {
                 return;
             }
-                Order = clsOrders.FindByRoomID(ucRoomCardInfo1.RoomID);
+            Order = clsOrders.FindByRoomID(ucRoomCardInfo1.RoomID);
             if (Order == null)
             {
                 return;

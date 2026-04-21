@@ -132,5 +132,9 @@
             {
                 return clsOrdersData.GetTotalPriceOfOrder(Orderid);
             }
+            public static double GetTotalProfitOfLastMonth()
+            {
+                return clsOrdersData.GetTotalProfitLastMonth();
+            }
         }
     }

@@ -21,7 +21,7 @@ namespace PsCafe_Project
         }
         private void _RefreshList()
         {
-            dt = clsOrders.GetAllOrdersDetails();
+            dt = clsOrders.GetAllOrderToday();
             dv = dt.DefaultView;
             dgvOrders.DataSource = dv;
             double totalprofit = 0;
